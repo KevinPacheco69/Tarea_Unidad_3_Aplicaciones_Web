@@ -14,7 +14,8 @@ const app = express();
 app.use(cors({
     origin: [
         "http://localhost:5173",
-        "http://localhost:4173"
+        "http://localhost:4173",
+        "https://tarea-unidad-3-aplicaciones-web.netlify.app"
     ]
 }));
 const PORT = process.env.PORT || 3000;
