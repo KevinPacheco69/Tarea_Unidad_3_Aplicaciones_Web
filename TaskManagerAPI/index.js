@@ -42,9 +42,7 @@ async function startServer() {
         console.log("Conexion con MySQL exitosa");
 
         server.listen(PORT, () => {
-            console.log(
-                `Servidor activo en http://localhost:${PORT}`
-            );
+            console.log(`Servidor activo en el puerto ${PORT}`);
             console.log("Socket.IO inicializado correctamente");
         });
 
