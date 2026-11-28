@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:3000/api/contact";
+const API_URL = `${import.meta.env.VITE_API_URL || "http://localhost:3000"}/api/contact`;
 
 // Enviar un mensaje de contacto a la API
 export async function sendContactMessage(contactData) {
